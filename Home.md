@@ -15,6 +15,8 @@ Although the game was inspired by Lego Island, the place in Allotment 3D exists 
 
 During creating this project I found [LDraw](https://ldraw.org) system. I decided to use it to build all objects, because it's easier than coding cubes and shapes in three.js and brings many other possibilities.
 
+Concept of chase camera for driving comes from [stemkoski](https://github.com/stemkoski/stemkoski.github.com/blob/master/Three.js/Chase-Camera.html)
+
 ## Problems
 
 Q: _why didn't you use collision detection? in the game the player can go through the walls and you can park car inside the hill..._
